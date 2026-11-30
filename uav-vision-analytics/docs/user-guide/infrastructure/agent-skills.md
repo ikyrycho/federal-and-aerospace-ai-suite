@@ -41,7 +41,7 @@ Build an OS image for my Intel Core Ultra system.
 ```
 
 ```text
-Create a bootable USB artifact using the ICT image at /path/to/image.raw.gz.
+Create a bootable USB artifact using the ICT image at /path/to/image.iso.
 ```
 
 ```text

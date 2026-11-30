@@ -147,7 +147,7 @@ Erase the filesystem signatures on the USB stick and write the ISO. Replace `sdb
 reported by `lsblk` if it is different — the target device is overwritten:
 
 ```bash
-sudo umount /dev/sdb || echo "not mounted"
+sudo umount /dev/sdb* || echo "not mounted"
 sudo wipefs --all /dev/sdb
 sudo dd if="$ICT_HOME/workspace/ubuntu-ubuntu24-x86_64/imagebuild/Default_ISO/fedaero-uncrewed-aerial-vehicle-blueprint-docker-ubuntu-unattended-24.04.iso" of=/dev/sdb bs=16M status=progress oflag=sync
 ```
