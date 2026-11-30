@@ -229,7 +229,7 @@ Validate and build this variant using the same commands as the default template 
 
 Expected output artifact type:
 
-- compressed raw image (`.iso`)
+- unattended installation ISO (`.iso`)
 
 ### Safety and rollback
 
