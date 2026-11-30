@@ -1,8 +1,8 @@
 # Infrastructure AI Agent Integration
 
-The Edge Node Infrastructure software ships a set of agent skills that let you run platform workflows through natural language, using GitHub Copilot or Claude Code. Instead of manually running scripts and commands, describe the outcome you want and the agent takes care of the rest.
+The Open edge Platform Infrastructure software ships a set of agent skills that let you run platform workflows through natural language, using GitHub Copilot or Claude Code. Instead of manually running scripts and commands, describe the outcome you want and the agent takes care of the rest.
 
-Some skills are meant to run from the developer host, while others are meant to run directly on the edge-node-infrastructure-blueprint.
+Some skills are meant to run from the `edge-node-infrastructure-blueprint` folder, while others are meant to run directly in the `image-composer-tool`.
 
 ## Available Skills
 
@@ -24,7 +24,7 @@ Some skills are meant to run from the developer host, while others are meant to 
 
 Open GitHub Copilot Chat or Claude Code in the repository workspace and describe what you want in natural language. The agent matches your request to the appropriate skill, asks for any missing inputs, then runs the workflow. These skills have been verified from a developer system and, where applicable, against a provisioned target system.
 
-For skills marked as **image-composer-tool*, run the agent CLI directly on the machine after installing and authenticating it. The repository skill scripts are available at `.github/skills` folder of the repository. Clone main branch of repository if repository is not present.
+For skills marked as **image-composer-tool**, run the agent CLI directly on the machine after installing and authenticating it. The repository skill scripts are available at `.github/skills` folder of the repository. Clone main branch of repository if repository is not present.
 
 For skills marked as **edge-node-infrastructure-blueprint**, run the agent CLI directly on the machine after installing and authenticating it. The repository skill scripts are available at `skills` folder of the repository. Clone main branch of repository if repository is not present.
 
@@ -41,7 +41,7 @@ copilot
 ### Example Prompts
 
 ```text
-Build an OS image for my Intel Core Ultra system. Use Ubuntu24 with Docker template.
+Build an OS image for my Intel Core Ultra system. Use Ubuntu24 for UAV with Docker template.
 ```
 
 ```text
