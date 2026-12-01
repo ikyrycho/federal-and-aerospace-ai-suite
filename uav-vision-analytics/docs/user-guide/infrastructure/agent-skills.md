@@ -24,7 +24,7 @@ Some skills are meant to run from the `edge-node-infrastructure-blueprint` folde
 
 Open GitHub Copilot Chat or Claude Code in the repository workspace and describe what you want in natural language. The agent matches your request to the appropriate skill, asks for any missing inputs, then runs the workflow. These skills have been verified from a developer system and, where applicable, against a provisioned target system.
 
-For skills marked as **image-composer-tool**, run the agent CLI directly on the machine after installing and authenticating it. The repository skill scripts are available at `.github/skills` folder of the repository. Clone `main` branch of repository if repository is not present.
+For skills marked as **image-composer-tool**, run the agent CLI directly on the machine after installing and authenticating it. The repository skill scripts are available at `.github/skills` folder of the repository. Clone `2026.3.0` branch of repository if repository is not present.
 
 For skills marked as **edge-node-infrastructure-blueprint**, run the agent CLI directly on the machine after installing and authenticating it. The repository skill scripts are available at `skills` folder of the repository. Clone `main` branch of repository if repository is not present.
 
