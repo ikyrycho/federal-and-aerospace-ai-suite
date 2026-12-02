@@ -22,7 +22,7 @@ to match.
 
 ## Installing application
 
-If `openedge-cli` wasn't installed in previous steps, start by installing it:
+Assure than `openedge-cli` is installed:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/open-edge-platform/edge-ai-libraries/refs/heads/release-2026.3.0/frameworks/oep-installer-cli/rendered/openedge-cli > /tmp/openedge-cli
@@ -31,6 +31,7 @@ sudo mv /tmp/openedge-cli /usr/bin
 ```
 
 Optionally, export a Hugging Face token. The configured models are public and do not require it; a token only helps when Hugging Face rate-limits anonymous downloads. Do not store the token in configuration files or commit it to version control.
+
 ```bash
 export HF_TOKEN=hf_...
 ```
@@ -54,7 +55,7 @@ If you want to use application with non-default settings, that are described in 
 Go into application folder
 
 ```bash
-cd ~/.local/open-edge-platform/handheld-multi-modal
+cd ~/.local/open-edge-platform/handheld-multi-modal/handheld-multi-modal/
 ```
 
 Start the application with the looping demo camera feeds:
@@ -63,7 +64,7 @@ Start the application with the looping demo camera feeds:
 make demo-up
 ```
 
-Or start it without demo cameras, and add your own cameras later in the console:
+Or start it without demo cameras, and add your own cameras later in the UI:
 
 ```bash
 make up
