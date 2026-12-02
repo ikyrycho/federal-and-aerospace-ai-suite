@@ -69,26 +69,7 @@ sudo /opt/edge/scripts/cdi/intel-cdi-specs-generator-gpu --cdi-dir /etc/cdi gpu
 sudo bash /opt/edge/scripts/cdi/intel-cdi-npu-generator.sh --cdi-dir /etc/cdi
 ```
 
-## Step 2: Configure Docker Daemon for CDI
-
-Check `/etc/docker/daemon.json`:
-
-```json
-{
-  "features": {
-    "cdi": true
-  },
-  "cdi-spec-dirs": ["/etc/cdi"]
-}
-```
-
-Restart Docker daemon after any changes:
-
-```bash
-sudo systemctl restart docker
-```
-
-## Step 3: Run Containers with CDI Devices
+## Step 2: Run Containers with CDI Devices
 
 ### GPU Container
 
