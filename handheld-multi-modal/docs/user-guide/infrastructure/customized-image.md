@@ -174,7 +174,7 @@ sudo dd if=$ICT_HOME/workspace/ubuntu-ubuntu24-x86_64/imagebuild/Default_ISO/fed
 
 After writing is done, remove USB stick from computer, connect it to target system and go into BIOS settings of target system. Select **Boot → Boot options** and select USB stick as boot device. Save changes and reboot. After reboot, automatic installation will start.
 
-After OS is installed, follow [Deploy Application](../multi-modal/install-multimodal.md) using `openedge-cli` tool to install application.
+After the OS is installed, configure connection and/or proxy to access Internet and wait for around ~5 minutes for automatic updates to finish. After that, follow [Deploy Application](../multi-modal/install-multimodal.md) using `openedge-cli` tool to install application.
 
 ## Package curation and template customization
 

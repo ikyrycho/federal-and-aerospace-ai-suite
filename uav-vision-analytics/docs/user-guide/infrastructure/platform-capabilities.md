@@ -30,7 +30,7 @@ sudo ./system-info.sh
 Save output to a file:
 
 ```bash
-sudo ./system-info.sh > sys-info.txt 2>&1
+sudo sh -c './system-info.sh > sys-info.txt 2>&1'
 ```
 
 > [!NOTE]
