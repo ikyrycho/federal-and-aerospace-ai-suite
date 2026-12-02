@@ -70,7 +70,7 @@ The following tables describe what is expected to be present on a system that ha
 | ISA extensions | SSE4.2, AVX, AVX2, AVX-VNNI, AES-NI, SHA-NI, VAES, VPCLMULQDQ, GFNI, MOVDIRI, MOVDIR64B (no AVX-512 / AMX) |
 | CPU governor | `intel_pstate` / `powersave`; HWP active, turbo enabled; |
 | OS | Ubuntu OS Version 24.04 LTS (`minimal-desktop-ubuntu`) |
-| Kernel | `linux-image-6.18-intel 260717T053932Z-r2`; command line: `xe.max_vfs=7 xe.force_probe=* modprobe.blacklist=i915 udmabuf.list_limit=8192` |
+| Kernel | `linux-image-7.0.0-42-generic`; command line: `xe.max_vfs=7 xe.force_probe=* modprobe.blacklist=i915 udmabuf.list_limit=8192` |
 | iGPU | `xe` driver 1.1.0; device `8086:b08f`; 8 Physical Functions (PFs), 7 SR-IOV Virtual Functions (VFs); persisted via `intel-sriov-vf.service` |
 | iGPU firmware | `ptl_guc_70.bin.zst`, `ptl_huc.bin.zst`, `ptl_gsc_1.bin.zst` |
 | NPU (NPU 5) | `intel_vpu` 1.0.0 (in-kernel); firmware `vpu_50xx_v1.bin` (Jun 30, 2026); `intel-level-zero-npu 1.35.0.20260722-29947505341~ubuntu24.04` |
@@ -85,11 +85,11 @@ The following tables describe what is expected to be present on a system that ha
 | Level Zero | `libze1` and `libze-dev 1.32.0`; `libze-intel-gpu1 26.27.39122.11-0`; `intel-level-zero-npu 1.35.0.20260722-29947505341~ubuntu24.04` |
 | oneAPI Deep Neural Network Library (oneDNN) | No installed oneDNN package was recorded in the captured report |
 | oneAPI TBB | `libtbb12`, `libtbbbind-2-5`, and `libtbbmalloc2 2021.11.0-2ubuntu2` |
-| VA-API / media | iHD driver `26.2.3`; `intel-media-va-driver-non-free 26.2.3-1ppa1~noble1`; `libva 2.23.0-1ppa1~noble3`; `libvpl2 1:2.16.0-1ppa1~noble1` |
+| VA-API / media | iHD driver `26.2.4`; `intel-media-va-driver-non-free 26.2.4-1ppa1~noble1`; `libva 2.23.0-1ppa1~noble3`; `libvpl2 1:2.17.0-1ppa1~noble1` |
 | GStreamer framework | Full plugin set that comprises base, good, bad, ugly, OpenCV, RTSP, and Qt5 |
-| Mesa | `mesa-vulkan-drivers` and `mesa-libgallium 26.0.3-1ppa1~noble1` |
+| Mesa | `mesa-vulkan-drivers` and `mesa-libgallium 26.0.8-1ppa1~noble1` |
 | Container Device Interface (CDI) | GPU specification generator written in Go programming language and built from source; NPU generator script |
-| Developer tools | `edge-node-infrastructure-blueprint` repo at `/opt/edge/developer/`; `system-info.sh` at `/opt/edge/developer/tools/system-info/` |
+| Developer tools | `power-tuning` repo at `/opt/edge/developer/power-tuning`; `system-info.sh` at `/opt/edge/developer/tools/system-info/` |
 
 ### Services
 
@@ -97,8 +97,8 @@ The following tables describe what is expected to be present on a system that ha
 |---|---|
 | Network Time Protocol (NTP) | `chrony` installed and enabled; configurable via `/etc/chrony/chrony.conf` |
 | Precision Time Protocol (PTP) | `linuxptp` available for precision time protocol |
-| Container runtime | Docker `27.5.1`, containerd, Buildx, and Compose plugin `v2.33.1` (active when `host_type=container`) |
-| Kubernetes server | K3s `v1.32.3+k3s1` single-node server (active when `host_type=kubernetes`); traefik disabled |
+| Container runtime | Docker `29.1.3`, containerd, Buildx, and Compose plugin `v2.33.1` (active when `docker` template is used) |
+| Kubernetes server | K3s `v1.32.3+k3s1` single-node server (active when `k3s` template is used); traefik disabled |
 | SR-IOV | `intel-sriov-vf.service` — provisions and persists 7 GPU VFs across reboots |
 | Power profiling | `set_power_profile.sh` for runtime package-power limits: `LowPower` (10 W), `BalancedLow` (15 W), `BalancedHigh` (20 W), `Performance` (25 W), `MaxPerformance` (platform maximum), or `Custom` targets |
 | Thermal profiling | `thermald` policy managed by `set_thermal_profile.sh`; staged Fan/Processor/`intel_powerclamp` trips with `cool`, `warm`, `hot`, `thermal-max`, and `custom` profiles; optional CHRG cooling device and kernel-default fallback |
@@ -107,7 +107,7 @@ The following tables describe what is expected to be present on a system that ha
 
 ### Kernel Performance and Debug Tooling
 
-User-space tools sourced from the Intel® Linux overlay (`linux-tools/`) and aligned with the installed kernel `linux-image-6.18-intel` build. They provide tracing, profiling, BPF, CPU power control, and related diagnostics tied to the running kernel.
+User-space tools sourced from the Intel® Linux overlay (`linux-tools/`) and aligned with the installed kernel `linux-image-7.0.0-42-generic` build. They provide tracing, profiling, BPF, CPU power control, and related diagnostics tied to the running kernel.
 
 | Package | Detail |
 |---|---|
@@ -134,7 +134,6 @@ User-space tools sourced from the Intel® Linux overlay (`linux-tools/`) and ali
 | Intel® device plugins | Node Feature Discovery (NFD), GPU plugin, NPU plugin — deployed as Helm charts |
 | SR-IOV accelerated containers | VF provisioning and CDI GPU specifications help enable passthrough to containers via device plugin |
 | NPU accelerated containers | CDI NPU generator and Intel® NPU device plugin for workload scheduling to NPU |
-| Provisioning scripts | `/opt/edge/scripts/` — `kubernetes-provision.sh`, `container-provision.sh`, `setup-kernel-depended-pkgs.sh` |
 
 <!--hide_directive
 :::{toctree}

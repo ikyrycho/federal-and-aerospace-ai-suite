@@ -167,7 +167,7 @@ sdb           8:16   1  28.7G  0 disk
 Remove filesystem on USB stick and write ISO file. Make sure to replace `sdb` to correct path if it is different using output from previous command.
 
 ```bash
-sudo umount /dev/sdb || echo "not mounted"
+sudo umount /dev/sdb* || echo "not mounted"
 sudo wipefs --all /dev/sdb
 sudo dd if=$ICT_HOME/workspace/ubuntu-ubuntu24-x86_64/imagebuild/Default_ISO/fedaero-handheld-blueprint-docker-ubuntu-unattended-24.04.iso of=/dev/sdb bs=16M status=progress oflag=sync
 ```
