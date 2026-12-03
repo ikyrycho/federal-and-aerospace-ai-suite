@@ -1,15 +1,20 @@
-# Edge Workloads and Benchmarks Guide
+# Benchmarks
 
-## Overview
+This section explains how to measure the performance of the Handheld (Soldier System)
+Blueprint. The blueprint offers two options, using the Edge Workloads and Benchmarks
+approach and the Visual Pipeline and Platform Evaluation Tool (ViPPET).
 
-The [Edge Workloads and Benchmarks](https://github.com/open-edge-platform/edge-workloads-and-benchmarks) suite validates Intel edge platform performance across four workload categories: vision AI inference, hardware-accelerated media processing, end-to-end video analytics pipelines, and generative AI. It measures throughput, latency, power consumption, and power efficiency across CPU, GPU, and NPU devices.
+The [Edge Workloads and Benchmarks Guide](./benchmarking/run-edge-benchmarks.md) describes
+the platform-level benchmarking process: vision AI inference, hardware-accelerated media
+processing, end-to-end video analytics pipelines, and generative AI.
 
-Use this guide after provisioning an edge node with the infrastructure software to quantify
-platform performance and validate hardware acceleration readiness.
+The [ViPPET Guide](./benchmarking/run-vippet.md) describes how to configure and run AI video
+pipelines on the device, and how to measure throughput, stream density, and hardware
+utilization.
 
-The Handheld Multi-Modal application itself reports live CPU, memory, GPU, NPU, and power
+The Handheld Multi-Modal application itself also reports live CPU, memory, GPU, NPU, and power
 telemetry in the **Resources** panel of the operator console. See the
-[Operator Guide](multi-modal/operator-guide.md#resources).
+[Operator Guide](./multi-modal/operator-guide.md#resources).
 
 ## Benchmark Categories
 
@@ -197,4 +202,5 @@ make clean-all        # Remove all generated content (models, media, results)
 - [OpenVINO Toolkit](https://docs.openvino.ai/)
 - [DL Streamer Documentation](https://docs.openedgeplatform.intel.com/2026.3/edge-ai-libraries/dlstreamer/index.html)
 - [Container Device Interface Guide](./infrastructure/configure-cdi.md) — CDI setup for GPU/NPU access
+- [DL Streamer Pipelines Guide](./infrastructure/build-dlstreamer-pipelines.md) — Building custom pipelines
 - [Platform Capabilities](./infrastructure/platform-capabilities.md) — Hardware and software stack details
