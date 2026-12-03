@@ -138,7 +138,7 @@ This configuration allows to change source of video (local file or RTSP stream),
 ## More Examples
 
 The skill includes additional example prompts at:
-`<dlstreamer-repo>/.github/skills/dlstreamer-coding-agent/examples/`
+`<dlstreamer-repo>/.github/skills/dlstreamer-coding-agent/example-prompts/`
 
 - People detection + tracking
 - License plate recognition
