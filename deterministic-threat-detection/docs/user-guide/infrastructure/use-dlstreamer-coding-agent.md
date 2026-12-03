@@ -14,7 +14,7 @@ The [DL Streamer](https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/
 
 ## Quick Start
 
-1. Open Claude Code inside your local `dlstreamer` repository
+1. Open Claude Code or Copilot inside your local `dlstreamer` repository
 2. Describe the video AI pipeline you want to build
 3. The agent asks clarifying questions if needed, then generates and runs the app
 
