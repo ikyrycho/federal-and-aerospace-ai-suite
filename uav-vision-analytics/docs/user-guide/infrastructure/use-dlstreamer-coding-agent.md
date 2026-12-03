@@ -7,7 +7,7 @@ SPDX-License-Identifier: Apache-2.0
 
 ## Overview
 
-The DL Streamer Coding Agent is a Claude Code skill that turns plain-English descriptions into working video-analytics applications. You describe what you want — it generates, builds, and validates a complete DL Streamer app.
+The [DL Streamer](https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/dlstreamer/index.html) Coding Agent is a Claude Code skill that turns plain-English descriptions into working video-analytics applications. You describe what you want — it generates, builds, and validates a complete DL Streamer app.
 
 **Skill location:** `<dlstreamer-repo>/.github/skills/dlstreamer-coding-agent/`
 (where `<dlstreamer-repo>` is your local clone of the [DL Streamer repository](https://github.com/open-edge-platform/dlstreamer))
@@ -89,9 +89,15 @@ my_app/
 It also:
 
 - Pulls the `intel/dlstreamer:latest` Docker image
-- Downloads and converts models to OpenVINO™ format
+- Downloads and converts models to OpenVINO format
 - Downloads your test video
 - Runs the app and checks that output is valid
+
+## DLStreamer Pipelines configuration
+
+`<dlstreamer-repo>/.github/skills/dlstreamer-coding-agent/references/pipeline-construction.md` contains skill that describes to agent how to configure GStreamer pipeline.
+This configuration allows to change source of video (local file or RTSP stream), device that performs inference (CPU/GPU/NPU), draw bounding boxes and so on.
+
 
 ## Supported Use Cases
 
@@ -120,7 +126,7 @@ It also:
 | ------------------------------- | ------------------------------------------------------- |
 | Docker pull fails               | Check network and `docker login`                        |
 | Model export runs out of memory | Use a smaller model variant                             |
-| Output video will not play      | Usually fixed by agent (EOS handling); re-run if needed |
+| Output video won't play         | Usually fixed by agent (EOS handling); re-run if needed |
 | Very slow first run (5-10 min)  | Normal — GPU compiles shaders on first inference        |
 | NPU inference fails             | Not all models support NPU; agent falls back to GPU     |
 

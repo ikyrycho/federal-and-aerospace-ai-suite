@@ -32,10 +32,6 @@ make clean              # down + remove generated per-device configuration
 make clean-demo         # remove demo videos and publisher containers
 make clean-history CONFIRM=yes  # tracks, evidence images, rules, alerts, mission documents
 make clean-all CONFIRM=yes      # everything above + models, caches, TLS keys
-# Copy to another device (no internet needed there)
-make bundle BUNDLE=<dir>       # Save images, source, models and caches (after a demo-up) IMAGES=no skips docker save when images are copied separately
-make bundle-load BUNDLE=<dir>  # Verify and restore them, then run make demo-up
-
 ```
 
 `clean-history` and `clean-all` refuse to run without `CONFIRM=yes`. Container images are downloaded on first start or imported from bundle and are never deleted on the machine. Camera crops are owned by a container user; if no application image is
