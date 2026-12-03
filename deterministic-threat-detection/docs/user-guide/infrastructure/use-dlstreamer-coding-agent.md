@@ -79,11 +79,17 @@ The agent generates a ready-to-run project:
 
 ```text
 my_app/
-├── my_app.py            # Main application (or .sh / .cpp)
-├── export_models.py     # Downloads and converts AI models
-├── requirements.txt     # Python dependencies
-├── README.md            # How to set up and run
-└── results/             # Output goes here at runtime
+├── my_app.py                  # Main app: argument parsing, pipeline, event loop
+├── export_models.py           # Downloads and exports models to OpenVINO IR (run once)
+├── export_requirements.txt    # Packages for exporting models (CPU-only torch)
+├── requirements.txt           # Packages the app needs at runtime
+├── README.md
+├── plugins/python/            # Optional: custom GStreamer elements
+│   └── gvaMyAnalytics.py
+├── config/                    # Optional: prompts, JSON configs
+├── models/                    # Created by export_models.py
+├── videos/                    # Input videos, downloaded by the user
+└── results/                   # Output video and JSON
 ```
 
 It also:
