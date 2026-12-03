@@ -98,7 +98,6 @@ It also:
 `<dlstreamer-repo>/.github/skills/dlstreamer-coding-agent/references/pipeline-construction.md` contains skill that describes to agent how to configure GStreamer pipeline.
 This configuration allows to change source of video (local file or RTSP stream), device that performs inference (CPU/GPU/NPU), draw bounding boxes and so on.
 
-
 ## Supported Use Cases
 
 | Category        | Examples                               |
