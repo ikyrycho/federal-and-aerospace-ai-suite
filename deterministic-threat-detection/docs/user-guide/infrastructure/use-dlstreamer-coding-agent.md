@@ -89,7 +89,7 @@ my_app/
 It also:
 
 - Pulls the `intel/dlstreamer:latest` Docker image
-- Downloads and converts models to OpenVINO format
+- Downloads and converts models to OpenVINO™ format
 - Downloads your test video
 - Runs the app and checks that output is valid
 
