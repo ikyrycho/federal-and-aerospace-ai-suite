@@ -83,7 +83,7 @@ Expected output — the container sees only the assigned GPU device:
 
 ```text
 card0
-renderD129
+renderD128
 ```
 
 ### NPU Container
@@ -164,8 +164,8 @@ devices:
             - path: /dev/dri/card0
               hostPath: /dev/dri/card0
               type: c
-            - path: /dev/dri/renderD129
-              hostPath: /dev/dri/renderD129
+            - path: /dev/dri/renderD128
+              hostPath: /dev/dri/renderD128
               type: c
         mounts:
             - hostPath: /dev/dri/by-path/pci-0000:00:02.1-card
