@@ -1,0 +1,27 @@
+<!--
+SPDX-FileCopyrightText: (C) 2026 Intel Corporation
+SPDX-License-Identifier: Apache-2.0
+-->
+
+# System Requirements
+
+This section provides the software, network, and optional hardware requirements for the machine
+that runs the Handheld Blueprint.
+
+## Supported Platforms
+
+**Operating Systems**
+
+- Ubuntu 24.04 LTS (required by the [Installation on Ubuntu](./installation-on-ubuntu.md) path)
+
+## Minimum requirements
+
+Handheld application has following requirements:
+
+|                 |                                        |
+| --------------- | -------------------------------------- |
+| Processor       | Intel® Core™ Ultra Processor Series 3  |
+| Memory          | 32 GB                                  |
+| Disk Space      | 100 GB                                 |
+| GPU/Accelerator | Integrated GPU or better required      |
+| NPU             | Required                               |
