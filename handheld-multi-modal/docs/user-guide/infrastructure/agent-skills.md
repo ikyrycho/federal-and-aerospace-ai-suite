@@ -8,7 +8,7 @@ of the rest.
 ## Available Skills
 
 Skills are split into 2 categories:
-1) Skill that could be used to modify power or thermal-related knobs on running system or quickly run benchmarks to validate that settings are applied correctly and work as intented are stored in `edge-node-infrastructure-blueprint`.
+1) Skill that could be used to modify power or thermal-related knobs on running system or quickly run benchmarks to validate that settings are applied correctly and work as intended are stored in `edge-node-infrastructure-blueprint`.
 2) Skills to build or modify ISO image by modifying existing template are stored in `image-composer-tool`. 
 
 To see how to use skills, refer to [skills installation documentation](#how-to-use-skills) later in documentation.
@@ -48,7 +48,7 @@ Following skills are present in `.github/skills` directory:
 | --- | --- |
 | `image-composer-build` | Builds a host OS image using the Image Composer Tool or ISO based curation |
 | `image-composer-custom` | Create custom disk image templates by extending canonical base templates with additional packages, repositories, and metadata — without touching the original image-templates/ directory |
-| `image-composer-list-os` | Create custom disk image templates by extending canonical base templates with additional packages, repositories, and metadata — without touching the original image-templates/ directory |
+| `image-composer-list-os` | List all buildable OS targets and template details from image-templates/. Use when users ask what OSes, distros, arches, or image types are available. |
 
 ## How to Use Skills
 
@@ -97,7 +97,7 @@ For every skill invocation the agent follows this fixed sequence:
 
 ## Example
 
-Fedaero applications are often running on battery-powered devices, so configuration of [power-efficent profile](power-and-thermal-profiles.md) could be extremely usefull:
+Fedaero applications are often running on battery-powered devices, so configuration of [power-efficent profile](power-and-thermal-profiles.md) could be extremely useful:
 
 Open AI console (such as Copilot or Claude Code) and start with prompt:
 
@@ -134,7 +134,7 @@ Will result following output and prompts:
  • Rollback: re-run  set_power_profile.sh  with a higher profile, or restore the  .orig  config and restart  intel_lpmd.service .    
 ```
 
-As it can be seen in example, agent automatically detected current settings with `PL1=30W`, selected correct `LowPower` profile and asked user if that profile could be applied to current machine. After receiving confirmation, profile was applied and agent performed validation of applied settings and confirmed that `PL1=10W` settings are configured.
+As it can be seen in output, agent automatically detected current settings with `PL1=30W`, selected correct `LowPower` profile and asked user if that profile could be applied to current machine. After receiving confirmation, profile was applied and agent performed validation of applied settings and confirmed that `PL1=10W` settings are configured.
 Manual check using `pt_mon.sh` script shows that `SysWatt` is slightly less than configured `10W` for `LowPower` profile:
 
 ```shell
