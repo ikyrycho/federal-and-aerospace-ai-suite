@@ -15,14 +15,14 @@ and hardware requirements, refer to
 
 ## Prerequisites
 
-- Ubuntu 24.04 LTS target with Internet access (or a [proxy](#proxy-configuration-optional) configured as described below).
+- Ubuntu 24.04 LTS target with Internet access (or a [configured proxy](#proxy-configuration-optional) configured as described below).
 - Curl installed (your distribution may come without it).
 - Sudo access on the target. The installer prompts for the sudo password unless
   `SUDO_PASSWORD` or `SUDO_ASKPASS` is set, or passwordless sudo is granted.
 
 ### Proxy configuration (Optional)
 
-If system requires proxy to download packages from internet, make sure to configure system-wide proxy by running:
+If system needs a proxy to download packages, configure a system-wide proxy:
 
 ```bash
 sudo tee -a /etc/environment <<'EOF'

@@ -6,7 +6,7 @@ SPDX-License-Identifier: Apache-2.0
 # System Requirements
 
 This section provides the software, network, and optional hardware requirements for the machine
-that runs the Handheld Blueprint.
+that runs the Handheld Multi-Modal.
 
 ## Supported Platforms
 
@@ -14,7 +14,7 @@ that runs the Handheld Blueprint.
 
 - Ubuntu 24.04 LTS (required by the [Installation on Ubuntu](./installation-on-ubuntu.md) path)
 
-## Minimum requirements
+## Minimum Requirements
 
 Handheld application has following requirements:
 

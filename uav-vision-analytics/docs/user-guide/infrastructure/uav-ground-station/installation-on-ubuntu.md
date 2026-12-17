@@ -20,7 +20,7 @@ and hardware requirements, refer to the
 
 ## Prerequisites
 
-- Ubuntu 24.04 LTS machine with Internet access (or a configured [proxy](#proxy-configuration-optional)).
+- Ubuntu 24.04 LTS machine with Internet access (or a [configured proxy](#proxy-configuration-optional)).
 - Sudo access. The installer prompts for the sudo password unless `SUDO_PASSWORD` or `SUDO_ASKPASS`
   is set, or passwordless sudo is granted.
 - A UAV host running [UAV Vision Analytics](../uav-vision-analytics/installation-on-ubuntu.md) for the dashboard to connect to.
@@ -28,7 +28,7 @@ and hardware requirements, refer to the
 
 ### Proxy configuration (Optional)
 
-If system requires proxy to download packages from internet, make sure to configure system-wide proxy by running:
+If system needs a proxy to download packages, configure a system-wide proxy:
 
 ```bash
 sudo tee -a /etc/environment <<'EOF'
