@@ -21,8 +21,8 @@ Handheld application has following requirements:
 |                 |                                        |
 | --------------- | -------------------------------------- |
 | Processor       | Intel® Core™ Ultra Processor Series 3  |
-| Memory          | 32 GB                                  |
-| Disk Space      | 100 GB                                 |
+| Memory          | 16 GB                                  |
+| Disk Space      | 50 GB                                 |
 | GPU/Accelerator | Integrated GPU or better required      |
 | NPU             | Required                               |
 | USB camera      | Realsense D4xx                         |
