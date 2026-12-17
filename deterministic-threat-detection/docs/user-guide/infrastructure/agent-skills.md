@@ -134,7 +134,7 @@ Will result following output and prompts:
  • Rollback: re-run  set_power_profile.sh  with a higher profile, or restore the  .orig  config and restart  intel_lpmd.service .    
 ```
 
-As it can be seen in example, agent automatically selected correct `LowPower` profile and asked user if that profile could be applied to current machine. After receiving confirmation, it was applied and agent performed validation of applied settings and confirmed that `10W` settings are configured.
+As it can be seen in example, agent automatically detected current settings with `PL1=30W`, selected correct `LowPower` profile and asked user if that profile could be applied to current machine. After receiving confirmation, profile was applied and agent performed validation of applied settings and confirmed that `PL1=10W` settings are configured.
 Manual check using `pt_mon.sh` script shows that `SysWatt` is slightly less than configured `10W` for `LowPower` profile:
 
 ```shell
