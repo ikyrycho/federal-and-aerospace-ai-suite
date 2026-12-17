@@ -65,7 +65,7 @@ application is ready.
 
 ## Custom Deployment Options
 
-Alternatively, if you want to change settings (such as device that is used in inference) of application, then use `make` instead of `openedge-cli`.
+Alternatively, if you want to change settings (such as device that is used in inference) of application before startup, then use `make` instead of `openedge-cli start`.
 
 > [!NOTE]
 > The first start prompts you to accept third-party licenses from [third-party-components.spdx](https://github.com/open-edge-platform/federal-and-aerospace-ai-suite/blob/main/handheld-multi-modal/third-party-components.spdx)

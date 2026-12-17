@@ -28,7 +28,7 @@ and hardware requirements, refer to the
 
 ### Proxy configuration (Optional)
 
-If system requires proxy to download packages from internet, make sure that configure system-wide proxy by running:
+If system requires proxy to download packages from internet, make sure to configure system-wide proxy by running:
 
 ```bash
 sudo tee -a /etc/environment <<'EOF'
