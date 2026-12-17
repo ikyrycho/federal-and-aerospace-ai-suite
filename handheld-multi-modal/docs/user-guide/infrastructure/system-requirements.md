@@ -25,3 +25,4 @@ Handheld application has following requirements:
 | Disk Space      | 100 GB                                 |
 | GPU/Accelerator | Integrated GPU or better required      |
 | NPU             | Required                               |
+| USB camera      | Realsense D4xx                         |
