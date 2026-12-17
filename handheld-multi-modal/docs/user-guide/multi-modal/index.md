@@ -56,13 +56,13 @@ an interactive architecture page at `/architecture.html`.
 
 | Service | Image | Role |
 |---------|-------|------|
-| DL Streamer Pipeline Server | `intel/dlstreamer-pipeline-server` | Detection, tracking, annotated WebRTC, MQTT events, evidence crops |
-| Chat Q&A Core | `intel/chatqna` (OpenVINO runtime) | Mission documents and assistant answers |
-| Audio Analyzer | `intel/audio-analyzer` | Speech-to-text (Whisper-medium, GPU) |
-| Text To Speech | `intel/text-to-speech` | Spoken alerts and answers (SpeechT5) |
-| Alert Agent | `intel/alert-agent-service` | Rule-mode alert dispatch, no LLM in the alert path |
-| Metrics Manager | `intel/metrics-manager` | Hardware telemetry |
-| Model Download | `intel/model-download` | Prepares the YOLO26s OpenVINO™ IR on the first start |
+| [DL Streamer Pipeline Server](https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/dlstreamer-pipeline-server/index.html) | `intel/dlstreamer-pipeline-server` | Detection, tracking, annotated WebRTC, MQTT events, evidence crops |
+| [Chat Q&A Core](https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/chat-question-and-answer-core/index.html) | `intel/chatqna` (OpenVINO runtime) | Mission documents and assistant answers |
+| [Audio Analyzer](https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/audio-analyzer/index.html) | `intel/audio-analyzer` | Speech-to-text (Whisper-medium, GPU) |
+| [Text To Speech](https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/text-to-speech/index.html) | `intel/text-to-speech` | Spoken alerts and answers (SpeechT5) |
+| [Alert Agent](https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/alert-agent-service/index.html) | `intel/alert-agent-service` | Rule-mode alert dispatch, no LLM in the alert path |
+| [Metrics Manager](https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/metrics-manager/index.html) | `intel/metrics-manager` | Hardware telemetry |
+| [Model Download](https://docs.openedgeplatform.intel.com/dev/edge-ai-libraries/model-download/index.html) | `intel/model-download` | Prepares the YOLO26s OpenVINO™ IR on the first start |
 | MediaMTX | `bluenviron/mediamtx` | RTSP input, WHIP/WHEP relay |
 | Coturn | `coturn/coturn` | Loopback-only TURN relay for tunnelled browsers |
 | Mosquitto | `eclipse-mosquitto` | MQTT between the pipeline server and the Backend |
