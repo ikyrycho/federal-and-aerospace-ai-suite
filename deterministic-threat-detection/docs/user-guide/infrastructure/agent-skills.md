@@ -7,22 +7,22 @@ of the rest.
 
 ## Available Skills
 
-Skills are split into 2 categories:
-1) Skill that could be used to modify power or thermal-related knobs on running system or quickly run benchmarks to validate that settings are applied correctly and work as intended are stored in `edge-node-infrastructure-blueprint`.
+Skills are split into two categories:
+1) Skills that could be used to modify power or thermal-related knobs on running system or quickly run benchmarks to validate that settings are applied correctly and work as intended are stored in `edge-node-infrastructure-blueprint`.
 2) Skills to build or modify ISO image by modifying existing template are stored in `image-composer-tool`. 
 
 To see how to use skills, refer to [skills installation documentation](#how-to-use-skills) later in documentation.
 
 ### Edge-node-infrastructure-blueprint
 
-If repo is not present locally, start by cloning it using
+If repo is not present locally, start by cloning it:
 
 ```shell
 git clone https://github.com/open-edge-platform/edge-node-infrastructure-blueprint.git
 cd edge-node-infrastructure-blueprint
 ```
 
-Following skills are present in `skills` directory:
+Following skills are in `skills` directory:
 
 | Skill | What it does |
 | --- | --- |
@@ -35,14 +35,14 @@ Following skills are present in `skills` directory:
 
 ### Image-composer-tool
 
-If repo is not present locally, start by cloning it using
+If repo is not present locally, start by cloning it:
 
 ```bash
 git clone https://github.com/open-edge-platform/image-composer-tool.git -b release/ict-2026.3
 cd image-composer-tool
 ```
 
-Following skills are present in `.github/skills` directory:
+Following skills are in `.github/skills` directory:
 
 | Skill | What it does |
 | --- | --- |
@@ -97,7 +97,7 @@ For every skill invocation the agent follows this fixed sequence:
 
 ## Example
 
-Fedaero applications are often running on battery-powered devices, so configuration of power-efficent profile could be extremely useful:
+Fedaero applications are often running on battery-powered devices, so configuration of power-efficient profile could be extremely useful:
 
 Open AI console (such as Copilot or Claude Code) and start with prompt:
 
@@ -105,7 +105,7 @@ Open AI console (such as Copilot or Claude Code) and start with prompt:
 Configure current machine to run on LowPower profile.
 ```
 
-Will result following output and prompts:
+The agent responds with output like this:
 
 ```text
  ● Ran 1 command, used 1 tool
