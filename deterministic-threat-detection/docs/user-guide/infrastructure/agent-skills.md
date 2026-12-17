@@ -97,7 +97,7 @@ For every skill invocation the agent follows this fixed sequence:
 
 ## Example
 
-Fedaero applications are offen running on battery-powered devices, so configuration of [power-efficent profile](../../../../handheld-multi-modal/docs/user-guide/infrastructure/power-and-thermal-profiles.md) could be extremely usefull:
+Fedaero applications are often running on battery-powered devices, so configuration of power-efficent profile could be extremely usefull:
 
 Open AI console (such as Copilot or Claude Code) and start with prompt:
 
