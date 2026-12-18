@@ -116,17 +116,15 @@ The agent responds with output like this:
    └ Apply?: true
  ● Apply LowPower and snapshot · 6s
  The machine is now on the LowPower profile, and the script exited with code 0. 
-```
-
-| Item | Value |
-| --- | --- |
-| Package (PkgWatt) | PL1 10 W, PL2 12.5 W (burst ratio 1.25), PL1 tau 28 s |
-| Package limit before | PL1 30 W, PL2 80 W |
-| psys (SysWatt) | PL1 10 W, PL2 12.5 W; the platform supports psys |
-| CPU tuning | EPP 179, EPB 10, ITMT off, intel_lpmd in AUTO state |
-| Post-change check | Package PL1 and PL2 read back as 10 W and 12.5 W, with RAPL enabled |
-
-```shell
+ ┌──────────────────────┬─────────────────────────────────────────────────────────────────────┐
+ │ Item                 │ Value                                                               │
+ ├──────────────────────┼─────────────────────────────────────────────────────────────────────┤
+ │ Package (PkgWatt)    │ PL1 10 W, PL2 12.5 W (burst ratio 1.25), PL1 tau 28 s               │
+ │ Package limit before │ PL1 30 W, PL2 80 W                                                  │
+ │ psys (SysWatt)       │ PL1 10 W, PL2 12.5 W; the platform supports psys                    │
+ │ CPU tuning           │ EPP 179, EPB 10, ITMT off, intel_lpmd in AUTO state                 │
+ │ Post-change check    │ Package PL1 and PL2 read back as 10 W and 12.5 W, with RAPL enabled │
+ └──────────────────────┴─────────────────────────────────────────────────────────────────────┘
  • Reboot: the power cap resets to firmware defaults on reboot.                                                                              ┃
  • Config backup: the script rewrote the  intel_lpmd  config, which stays on disk. The original is saved as                                  ┃
     /usr/local/etc/intel_lpmd/intel_lpmd_config_F6_M204.xml.orig .                                                                           ┃
